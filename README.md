@@ -23,10 +23,12 @@ A full-stack habit tracking application built with Flask backend, React frontend
 
 ```
 coderslab-demo-1/
-├── backend/           # Flask API
+├── backend/           # Flask API, SQLite database
 ├── frontend/          # React app
-├── database/          # SQLite database
 └── README.md
+└── QUICKSTART.md
+└── PROJECT_OVERVIEW.md
+└── setup.sh
 ```
 
 ## Setup Instructions

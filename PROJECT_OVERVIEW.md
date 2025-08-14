@@ -9,7 +9,9 @@ The app allows users to create, track, and analyze their daily habits with an in
 
 ```
 coderslab-demo-1/
-├── backend/                 # Flask API Server
+├── backend/                # Flask API Server
+│   ├── instance/
+│   │   ├── app.db          # SQLite db
 │   ├── app.py              # Main Flask application
 │   ├── requirements.txt    # Python dependencies
 │   └── demo_data.py        # Demo data population script
@@ -23,7 +25,6 @@ coderslab-demo-1/
 │   ├── public/             # Static assets
 │   ├── package.json        # Node.js dependencies
 │   └── tailwind.config.js  # Tailwind CSS configuration
-├── database/               # SQLite database files
 ├── setup.sh               # Automated setup script
 ├── QUICKSTART.md          # Quick start guide
 └── README.md              # Project documentation
@@ -144,6 +145,7 @@ npm start
 ```bash
 # After starting backend
 cd backend
+python mi
 python demo_data.py
 ```
 ---
