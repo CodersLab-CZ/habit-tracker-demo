@@ -15,10 +15,10 @@ app.permanent_session_lifetime = timedelta(days=30)
 
 app.config.update(
     REMEMBER_COOKIE_DURATION=timedelta(days=30),
-    REMEMBER_COOKIE_SECURE=True,        # True in production (HTTPS)
+    REMEMBER_COOKIE_SECURE=False,        # Set to True in production (HTTPS)
     REMEMBER_COOKIE_HTTPONLY=True,
     REMEMBER_COOKIE_SAMESITE="Lax",     # or "None" if you must do cross-site; then require HTTPS
-    SESSION_COOKIE_SECURE=True,
+    SESSION_COOKIE_SECURE=False,         # Set to True in production (HTTPS)
     SESSION_COOKIE_HTTPONLY=True,
     SESSION_COOKIE_SAMESITE="Lax",
 )
